@@ -1,7 +1,7 @@
 
 # Hi, I'm Yash Goyal
 
-CS student focusing on backend services, networking, and systems programming. Most of my time goes into C++, Go, Python, and JavaScript—usually trying to see what happens underneath the abstractions before reaching for a framework.
+CS student focusing on backend services, networking, and systems programming. Most of my time goes into C++, Python, and JavaScript—usually trying to see what happens underneath the abstractions before reaching for a framework.
 
 ## What I'm working on
 - Backend services, sockets, and dev tools
@@ -13,7 +13,7 @@ CS student focusing on backend services, networking, and systems programming. Mo
 - **Backend & Systems:** TCP/HTTP, CMake, Linux, Node.js
 - **Frontend:** React
 - **Databases & Storage:** MongoDB, MySql
-- **Tools:** Git, Docker
+- **Tools:** Git
 
 ## Projects
 | Project | Notes | Stack |
